@@ -1,0 +1,5 @@
+if(EXISTS "/mnt/c/Users/daria/Desktop/oop/лаба7/build/tests[1]_tests.cmake")
+  include("/mnt/c/Users/daria/Desktop/oop/лаба7/build/tests[1]_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()

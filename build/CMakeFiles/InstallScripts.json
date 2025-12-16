@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/mnt/c/Users/daria/Desktop/oop/\u043b\u0430\u0431\u04307/build/cmake_install.cmake",
+		"/mnt/c/Users/daria/Desktop/oop/\u043b\u0430\u0431\u04307/build/_deps/googletest-build/cmake_install.cmake",
+		"/mnt/c/Users/daria/Desktop/oop/\u043b\u0430\u0431\u04307/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/mnt/c/Users/daria/Desktop/oop/\u043b\u0430\u0431\u04307/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

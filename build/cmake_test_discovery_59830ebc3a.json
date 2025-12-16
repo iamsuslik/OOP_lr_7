@@ -1,0 +1,72 @@
+{
+  "tests": 12,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "NPCTest",
+      "tests": 12,
+      "testsuite": [
+        {
+          "name": "FactoryNPCCreation",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 42
+        },
+        {
+          "name": "DirectNPCCreation",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 58
+        },
+        {
+          "name": "DistanceCalculation",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 67
+        },
+        {
+          "name": "SlaverFightLogicWithVisitor",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 76
+        },
+        {
+          "name": "KnightFightLogicWithVisitor",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 108
+        },
+        {
+          "name": "SquirrelFightLogicWithVisitor",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 137
+        },
+        {
+          "name": "SaveAndLoadWithFactory",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 168
+        },
+        {
+          "name": "FactoryObservers",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 205
+        },
+        {
+          "name": "InvalidTypeLoad",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 218
+        },
+        {
+          "name": "OutputOperator",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 226
+        },
+        {
+          "name": "VisitorDifferentAttackers",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 239
+        },
+        {
+          "name": "PrintMethod",
+          "file": "\/mnt\/c\/Users\/daria\/Desktop\/oop\/\u00D0\u00BB\u00D0\u00B0\u00D0\u00B1\u00D0\u00B07\/test\/test_all.cpp",
+          "line": 260
+        }
+      ]
+    }
+  ]
+}
